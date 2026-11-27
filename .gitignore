@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.log
+venv/
+backups/
+datos/inventario_regional.json
